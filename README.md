@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Khushi Purwar
 
-<!--
-**khushi25bce10021-ux/khushi25bce10021-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech CSE Core Student** at VIT Bhopal  
+**Year:** 1st Year  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I am a passionate Computer Science student exploring the world of technology.  
+Currently, I am building my foundation in programming, problem-solving, and development.  
+I am especially interested in learning **Web Development, Python, and AI/ML**.
+
+---
+
+## What I'm Learning
+- Python Programming 
+- Data Structures & Algorithms  
+- Web Development (HTML, CSS, JavaScript)  
+- Basics of Artificial Intelligence & Machine Learning  
+
+---
+
+## My Goals
+- Build real-world projects  
+- Strengthen problem-solving skills  
+- Contribute to open-source  
+- Secure good internships during my college years  
+
+---
+
+## Tools & Platforms
+- GitHub  
+- LinkedIn  
+- Kaggle  
+- Google Workspace  
+
+---
+
+## Current Focus
+Improving my coding skills and learning how to build practical, real-world applications.
+
+---
+
+⭐ *“Learning step by step and growing every day.”*
